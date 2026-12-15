@@ -1,0 +1,37 @@
+{
+  "algorithm": "linear SVM",
+  "source_sklearn_version": "0.24.2",
+  "feature_order": [
+    "Married",
+    "Dependents",
+    "Education",
+    "Self_Employed",
+    "ApplicantIncome",
+    "CoapplicantIncome",
+    "LoanAmount",
+    "Loan_Amount_Term",
+    "Credit_History",
+    "Property_Area"
+  ],
+  "weights": [
+    3.4346367273493454,
+    2.5011666094569476,
+    5.850379301720692,
+    -0.5661260478962165,
+    0.0004033829609397799,
+    -0.0007391548060695641,
+    0.006141424036513854,
+    -0.015122897428227589,
+    12.677668834783272,
+    1.4398525561147713
+  ],
+  "intercept": -8.96699987912937,
+  "classes": [
+    0,
+    1
+  ],
+  "verification": {
+    "matched_predictions": 10002,
+    "max_absolute_score_difference": 4.840340363188034e-06
+  }
+}
