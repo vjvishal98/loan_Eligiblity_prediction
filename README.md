@@ -2,6 +2,8 @@
 
 An educational machine-learning web application by Vishal Joshi. A responsive HTML/CSS/JavaScript frontend is integrated with the original trained linear Support Vector Machine through a FastAPI backend. The application shows the historical model's binary class and an independent mathematical sanity check, not a real lending decision.
 
+Live Demo:https://loanlens-zv6z.onrender.com/
+
 ## Version 3: CIBIL score range check
 
 The optional CIBIL score field accepts fictional whole numbers from 300 to 900, with a Check range button and a server-rendered score display. It validates format and range only; it does not query TransUnion CIBIL, retrieve a credit report or verify that a score is genuine. The original model was not trained on CIBIL scores, so the optional field does not influence its prediction or the existing sanity check. No PAN, Aadhaar, phone, OTP, credit report or other identifier is collected. The demo does not persist the submitted score.
